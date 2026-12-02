@@ -105,6 +105,10 @@ export class HomepageComponent implements OnInit {
     });
   }
 
+  public returnFileswithASpecificName(name: string){
+    
+  }
+
 
   public logOut(){
     localStorage.clear();    

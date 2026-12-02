@@ -20,7 +20,9 @@ export class SearchcomponenmtComponent {
 
   public search(form: NgForm): void {
     this.stringToSearch = form.value.searchText;
-    this.requestSub = this.getfiles.getAllFiles().subscribe((resp) => {
+    this.requestSub = this.getfiles.getFilebySongName(this.stringToSearch).subscribe((resp) => {
+      console.log(resp);
+      
       
     });
 

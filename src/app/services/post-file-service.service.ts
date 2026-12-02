@@ -46,6 +46,11 @@ export class PostFileServiceService {
     return this.http.get(url, {responseType: 'blob'})
       .pipe(catchError(this.handleError));
   };
+  public getFilebySongName(songName: string): Observable<any>{
+    const url = `http://localhost:8080/api/v1/file/${songName}`;
+    return this.http.get(url, {responseType: 'blob'})
+      .pipe(catchError(this.handleError));
+  }
 
   public deleteFileById(id: string): Observable<any>{
     const url = `http://localhost:8080/api/v1/file/${id}`;
